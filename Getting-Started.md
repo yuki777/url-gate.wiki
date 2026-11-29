@@ -7,11 +7,12 @@ URL Gate is a Chrome extension that asks for Touch ID before opening the URLs yo
 
 ## Install
 
-1. Clone [the repository](https://github.com/yuki777/url-gate), or download it as a zip and extract it.
-2. Open `chrome://extensions` and turn on "Developer mode".
-3. Press "Load unpacked" and choose the folder.
+1. Open [URL Gate in the Chrome Web Store](https://chromewebstore.google.com/detail/url-gate/kfbipknhomicdibklelfgeolopgpnohg).
+2. Press "Add to Chrome", then "Add extension" in the dialog that asks for confirmation.
 
-The options page opens by itself right after installation. To open it later, go to the extension's "Details" → "Extension options".
+The options page opens by itself right after installation. To open it later, go to `chrome://extensions`, then the extension's "Details" → "Extension options".
+
+Chrome keeps the extension up to date by itself. To run the code from the repository instead, see [Install from source](https://github.com/yuki777/url-gate#install-from-source) in the README.
 
 ## Register Touch ID
 
