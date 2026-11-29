@@ -1,8 +1,10 @@
 URL Gate is a Chrome extension that asks for Touch ID before opening the URLs you choose. It keeps an AI agent that drives your browser from getting past an admin or authorization page on its own.
 
+**[Install URL Gate from the Chrome Web Store](https://chromewebstore.google.com/detail/url-gate/kfbipknhomicdibklelfgeolopgpnohg)**
+
 ## Guides
 
-- [Getting started](Getting-Started): install the extension, register Touch ID for the first time, and choose the URLs to protect
+- [Getting started](Getting-Started): install the extension from the Chrome Web Store, register Touch ID for the first time, and choose the URLs to protect
 
 ## Reference
 
